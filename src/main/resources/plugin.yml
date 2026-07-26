@@ -2,4 +2,15 @@ name: HourlyQuote
 version: ${project.version}
 main: com.hourlyquote.HourlyQuote
 api-version: '1.21'
-description: Sends a random quote to each player every hour
+description: Sends a random quote to each player every hour with WikiQuote support
+
+commands:
+  hourlyquote:
+    description: HourlyQuote admin commands
+    usage: /hourlyquote <quote [id]|cooldown <seconds>|lang|reload|status|quotedownload>
+    permission: hourlyquote.admin
+
+permissions:
+  hourlyquote.admin:
+    description: Allows using HourlyQuote admin commands
+    default: op
