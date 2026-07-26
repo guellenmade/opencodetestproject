@@ -1,0 +1,5 @@
+name: HourlyQuote
+version: ${project.version}
+main: com.hourlyquote.HourlyQuote
+api-version: '1.21'
+description: Sends a random quote to each player every hour
