@@ -1,3 +1,6 @@
+# ATENTION
+This software is 100% Ai. some features wont work and may be fixed in the future. this is only a product of my boredom. 
+
 # HourlyQuote
 
 A Vibecoded Spigot plugin that sends a random quote to all online players every hour. All players receive the same quote. Includes built-in WikiQuote integration for downloading quotes in multiple languages.
